@@ -1,0 +1,15 @@
+; The ViceHook.dll exports VHMM uses, for its import library (ViceHook.lib):
+;   llvm-lib /def:sdk/vicehook/ViceHook.def /machine:x64 /out:build/ViceHook.lib   (lib.exe takes the same)
+LIBRARY ViceHook.dll
+EXPORTS
+    scriptRegister
+    scriptUnregister
+    scriptWait
+    keyboardHandlerRegister
+    keyboardHandlerUnregister
+    blockGameInput
+    drawRect
+    drawText
+    showNotification
+    getHookVersion
+    logLine
