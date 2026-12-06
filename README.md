@@ -85,7 +85,7 @@ BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
 ```
 
 [`examples/hello_tab.cpp`](examples/hello_tab.cpp) is a complete plugin with every kind of row, and
-Camera Hold has a real tab (its settings, kept in step with its ini file).
+[Camera Hold](https://github.com/Woovie/camera-hold) has a real tab (its settings, kept in step with its ini file).
 
 ### Rows
 
